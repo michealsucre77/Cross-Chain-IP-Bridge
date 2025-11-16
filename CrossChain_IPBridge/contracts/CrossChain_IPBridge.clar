@@ -51,7 +51,6 @@
         value-estimate: uint
     }
 )
-
 ;; Store cross-chain proofs
 (define-map cross-chain-proofs
     { request-id: uint, proof-index: uint }
