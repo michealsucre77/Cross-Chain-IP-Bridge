@@ -243,7 +243,6 @@
         (ok request-id)
     )
 )
-
 ;; Relay confirms a bridge request from another chain
 (define-public (relay-confirm-bridge
     (request-id uint)
