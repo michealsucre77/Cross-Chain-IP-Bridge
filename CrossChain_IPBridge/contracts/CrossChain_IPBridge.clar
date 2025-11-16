@@ -192,7 +192,6 @@
 )
 
 ;; Public functions
-
 ;; Initialize a bridge request to transfer IP to another chain
 (define-public (initiate-bridge-request
     (ip-hash (buff 32))
