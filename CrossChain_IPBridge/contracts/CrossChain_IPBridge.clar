@@ -70,7 +70,6 @@
         confirmed-by: (list 10 principal)
     }
 )
-
 ;; Store claimed IP assets on this chain
 (define-map claimed-ip-assets
     { ip-hash: (buff 32) }
