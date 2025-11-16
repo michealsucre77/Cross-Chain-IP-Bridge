@@ -475,7 +475,6 @@
         (ok true)
     )
 )
-
 ;; Update minimum confirmations required
 (define-public (set-min-confirmations (new-min uint))
     (begin
