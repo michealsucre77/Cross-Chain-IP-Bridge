@@ -363,7 +363,6 @@
         (ok true)
     )
 )
-
 ;; Transfer ownership of claimed IP asset
 (define-public (transfer-ip-ownership
     (ip-hash (buff 32))
