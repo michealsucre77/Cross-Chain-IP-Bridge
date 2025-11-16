@@ -432,7 +432,6 @@
 )
 
 ;; Admin functions
-
 ;; Add or update authorized relay
 (define-public (set-authorized-relay
     (relay principal)
