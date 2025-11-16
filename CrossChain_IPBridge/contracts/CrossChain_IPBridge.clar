@@ -110,7 +110,6 @@
         timestamp: uint
     }
 )
-
 ;; Chain configuration
 (define-map supported-chains
     { network-id: uint }
